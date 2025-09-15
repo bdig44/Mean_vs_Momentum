@@ -1,0 +1,16 @@
+/build/
+/cmake-build-*/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+.DS_Store
+# CLion project settings
+/.idea/
+/cmake-build-*/
+
+
